@@ -13,6 +13,9 @@ The objective of this repository is to document my journey in mastering Python f
 ## 📁 Repository Structure & Progress
 
 * 📂 **Exercise-1:** Introduction to Python variables, basic mathematical operations, and environment setup.
+* 📂 **Exercise-2:** Python lists, indexing, basic data manipulation, and version control fundamentals.
+* 📂 **Exercise-3:** `for` loops, conditional statements (`if`/`elif`/`else`), and automating repetitive calculations.
+* 📂 **Exercise-4:** Defining functions, creating python script files, and learning to utilize AI and LLMs in writing code.
 * 📂 *(Future exercises will be added dynamically as I advance through the 7-week curriculum).*
 
 ## 🌍 Connection to Geophysics
